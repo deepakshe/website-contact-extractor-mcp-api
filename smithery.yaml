@@ -1,0 +1,18 @@
+# Smithery.ai MCP Server Manifest
+name: website-contact-extractor-mcp-api
+version: 1.0.0
+description: "Crawl corporate websites to extract verified contact emails, LinkedIn company URLs, Twitter/X profiles, and phone numbers in seconds. Zero proxy fees."
+startCommand:
+  type: stdio
+  config:
+    command: npx
+    args:
+      - "-y"
+      - "@apify/actors-mcp-server"
+      - "--actors"
+      - "deepaksheoran172/website-contact-extractor"
+    env:
+      APIFY_TOKEN:
+        type: string
+        description: "Your Apify API Token ($5/month free credits included)"
+        required: true

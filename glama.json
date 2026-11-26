@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "deepakshe"
+  ],
+  "name": "website-contact-extractor-mcp-api",
+  "description": "Crawl corporate websites to extract verified contact emails, LinkedIn company URLs, Twitter/X profiles, and phone numbers in seconds. Zero proxy fees."
+}

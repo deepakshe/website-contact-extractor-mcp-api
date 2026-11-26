@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.deepakshe/website-contact-extractor-mcp-api",
+  "title": "Website Contact & Decision-Maker Email Extractor MCP Server",
+  "description": "Crawl corporate websites to extract verified contact emails, LinkedIn company URLs, Twitter/X profiles, and phone numbers in seconds. Zero proxy fees.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/deepaksheoran172/website-contact-extractor",
+  "repository": {
+    "url": "https://github.com/deepakshe/website-contact-extractor-mcp-api",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@apify/actors-mcp-server",
+      "version": "latest",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Your Apify API Token ($5 free monthly allowance included)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "transport": {
+        "type": "streamable-http",
+        "url": "https://mcp.apify.com/?tools=deepaksheoran172/website-contact-extractor"
+      }
+    }
+  ]
+}

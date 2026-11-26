@@ -1,0 +1,10 @@
+# Website Contact & Decision-Maker Email Extractor (`website-contact-extractor-mcp-api`)
+
+> Crawl corporate websites to extract verified contact emails, LinkedIn company URLs, Twitter/X profiles, and phone numbers in seconds. Zero proxy fees.
+
+## Endpoints & Connections
+- Apify Store URL: https://apify.com/deepaksheoran172/website-contact-extractor
+- Remote MCP (Streamable HTTP): `https://mcp.apify.com/?tools=deepaksheoran172/website-contact-extractor`
+- Stdio MCP: `npx -y @apify/actors-mcp-server --actors deepaksheoran172/website-contact-extractor`
+- Standby HTTP API: `https://deepaksheoran172--website-contact-extractor.apify.actor`
+- Full 63-Actor Catalog: https://deepakshe.github.io/b2b-mcp-apify-scrapers-hub/llms.txt
